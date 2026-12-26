@@ -49,6 +49,7 @@ html {
   --backgroundColor: var(--grey-50);
   --textColor: var(--grey-900);
   --borderRadius: 0.25rem;
+  --borderRadiusL: 1rem;
   --letterSpacing: 1px;
   --transition: 0.3s ease-in-out all;
   --max-width: 1120px;
@@ -417,7 +418,7 @@ Hero
   height: 40vh;
   background: url('../assets/main.jpeg') center/cover no-repeat;
   margin-bottom: 2rem;
-  border-radius: var(--borderRadius);
+  border-radius: var(--borderRadiusL);
   position: relative;
 }
 
@@ -428,6 +429,7 @@ Hero
   top: 0;
   left: 0;
   background: rgba(0, 0, 0, 0.4);
+  border-radius: var(--borderRadiusL);
   display: flex;
   align-items: center;
   justify-content: center;
